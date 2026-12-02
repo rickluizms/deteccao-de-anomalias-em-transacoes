@@ -1,0 +1,18 @@
+[project]
+name = "deteccao-de-anomalias-em-transacoes"
+version = "0.1.0"
+description = "Notebook de detecção de fraude em transações para o lab DIO Santander"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.1.0",
+    "jupyterlab>=4.5.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.9.1",
+    "seaborn>=0.13.2",
+    "shap>=0.54.1",
+    "xgboost>=3.4.1",
+]
+
